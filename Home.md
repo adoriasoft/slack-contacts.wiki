@@ -19,6 +19,6 @@
     on this page. These changes are effective immediately, after they are posted on this page.</p>
 
 <p><strong>Contact Us</strong></p>
-<p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at [https://adoriasoft.com/](https://adoriasoft.com/).</p>
+<p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at <a href="https://adoriasoft.com/">https://adoriasoft.com/</a>.</p>
 </body>
 </html>
